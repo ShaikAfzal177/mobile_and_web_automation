@@ -1,0 +1,28 @@
+# Python compiled files
+*.pyc
+__pycache__/
+.pytest_cache
+
+# Environment variables
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Report/logs
+/reports
+*report.html
+*appium.log
+*.log
+
+# Static folders
+assets/
+
+# Screenshots folder
+screenshots/
+apps/

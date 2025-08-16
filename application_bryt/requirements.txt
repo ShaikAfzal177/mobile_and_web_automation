@@ -1,0 +1,10 @@
+pytest
+selenium
+pytest-bdd
+pytest-html
+requests
+webdriver-manager
+pytest-html
+faker
+xdist
+Appium-Python-Client
